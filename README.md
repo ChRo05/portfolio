@@ -123,11 +123,12 @@ permalink: /
 | 教材 | 内容 | リンク |
 | :-- | :-- | :-- |
 | **IT計算問題アプリ** | IPA試験の受験者向け。計算問題658問 | [アプリ](https://chro05.github.io/it-keisan-app/) ・ [操作マニュアル](https://chro05.github.io/it-keisan-app/manual/) |
-| **情報I 用語暗記アプリ** | 情報Iの用語1853語を、スマホで5問ずつ | [アプリ](https://chro05.github.io/joho-yougo-anki/) |
+| **情報I 用語暗記アプリ** | 情報Iの用語1853語を、スマホで5問ずつ | [アプリ](https://chro05.github.io/joho-yougo-anki/) ・ [学習者用](https://drive.google.com/drive/folders/16e30pcVipah9bsK9LCA1-OL2L9wO1nBz) |
 | **Pythonドリル** | Pythonの問題295問 | [アプリ](https://chro05.github.io/python3-drill/) ・ [学習者用](https://drive.google.com/drive/folders/1YB6u1xf0qZsJpnQGC9XsoxsvSvx6lowJ) ・ [教員用](https://drive.google.com/drive/folders/1XR3--FCutk1NlkWqjMkhVaSUYDtMNW24) ・ [印刷用](https://drive.google.com/drive/folders/1ZJKYl0upekcce6J7gd-0CaITVuW2PYPj) |
 | **簿記 仕訳トレーニング** | 仕訳124問 | [アプリ](https://chro05.github.io/boki_training-drill/) ・ [学習者用](https://drive.google.com/drive/folders/1twoZBM7gLuKGG72omvCfFf1AmJD9_jZB) ・ [教員・研修担当用](https://drive.google.com/drive/folders/1Q01q8XJkc2T5e89FhvJxbEeZ3iwN3RG8) ・ [印刷用](https://drive.google.com/drive/folders/1yZPLDOVqQxqU8VBBBDmYH9qll2IXh2fy) |
 | **先生のPC時短ワザ（Windows版）** | フォルダの一括作成で、200回の操作を1回に | [PDF](https://drive.google.com/file/d/1ZRSM8A-Bdya2FMM0fRQO0zJVqHeQiuVE/view) |
 | **1行言い換えワークシート** | 15分書いて、1行言い換える | [使い方（画像）](https://drive.google.com/file/d/1tkFwbCSwV2Lo3PU_P6B1ixVpgUjBohfy/view) ・ [ワークシート（PDF）](https://drive.google.com/file/d/1nGQ-W76GCAnOtVy9txGfuT-Ee4yw108P/view) |
+| **人が育つチーム診断とワークシート** | 教える人向け。チームの育成を設計する診断とワークシート（デジタル版・印刷版） | [配布フォルダ](https://drive.google.com/drive/folders/1QWtKrkHAPvUoDBggvh-gRu76AG_MNks8) |
 
 ### 📘 著書
 
