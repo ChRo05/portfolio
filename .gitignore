@@ -1,0 +1,13 @@
+# ローカル限定（リモートへ push しない）
+LINKEDIN_DRAFT.md
+LINKEDIN_PROFILE.md
+TODO.local.md
+
+# 学習用データ素材（公開しない）
+looker-studio-demo/
+
+# macOS が自動生成するシステムファイル
+.DS_Store
+
+# エディタのローカル履歴
+.history/
